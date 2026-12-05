@@ -1068,65 +1068,116 @@
                         [1B] Ergotherapeutische Diagnostik
                     </h2>
 
-                                        <div class="form-group">
+                    <div class="form-group">
                         <label
-                            >Standardisierte Test- und Messverfahren / Assessments</label
+                            >Ausgangspunkt sind die Anliegen des
+                            Klienten(-systems) aus 1A</label
                         >
                     </div>
 
-                    <div class="table-container">
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th>Bezeichnung</th>
-                                    <th>
-                                        Zusammenfassung der Ergebnisse der
-                                        Test-/Messverfahren
-                                    </th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>
-                                        <input
-                                            type="text"
-                                            name="_test1"
-                                        />
-                                    </td>
-                                    <td>
-                                        <textarea
-                                            name="_test_erg1"
-                                        ></textarea>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <input
-                                            type="text"
-                                            name="_test2"
-                                        />
-                                    </td>
-                                    <td>
-                                        <textarea
-                                            name="_test_erg2"
-                                        ></textarea>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <input
-                                            type="text"
-                                            name="_test3"
-                                        />
-                                    </td>
-                                    <td>
-                                        <textarea
-                                            name="_test_erg3"
-                                        ></textarea>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
+                                        
+
+                    <div class="fieldset">
+                        <legend>
+                            Risikofaktoren, die Einfluss auf die Ergotherapie
+                            nehmen (können)
+                        </legend>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input
+                                    type="checkbox"
+                                    id="risiko_keine"
+                                    name="risikofaktoren"
+                                    value="keine"
+                                />
+                                <label for="risiko_keine">keine</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input
+                                    type="checkbox"
+                                    id="risiko_suizidalitaet"
+                                    name="risikofaktoren"
+                                    value="suizidalitaet"
+                                />
+                                <label for="risiko_suizidalitaet"
+                                    >Suizidalität</label
+                                >
+                            </div>
+                            <div class="checkbox-item">
+                                <input
+                                    type="checkbox"
+                                    id="risiko_schmerz"
+                                    name="risikofaktoren"
+                                    value="schmerz"
+                                />
+                                <label for="risiko_schmerz">Schmerz</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input
+                                    type="checkbox"
+                                    id="risiko_eigengefaehrdend"
+                                    name="risikofaktoren"
+                                    value="eigengefaehrdend"
+                                />
+                                <label for="risiko_eigengefaehrdend"
+                                    >eigengefährdendes Verhalten</label
+                                >
+                            </div>
+                            <div class="checkbox-item">
+                                <input
+                                    type="checkbox"
+                                    id="risiko_sturz"
+                                    name="risikofaktoren"
+                                    value="sturz"
+                                />
+                                <label for="risiko_sturz">Sturzgefahr</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input
+                                    type="checkbox"
+                                    id="risiko_fremdgefaehrdend"
+                                    name="risikofaktoren"
+                                    value="fremdgefaehrdend"
+                                />
+                                <label for="risiko_fremdgefaehrdend"
+                                    >fremdgefährdendes Verhalten</label
+                                >
+                            </div>
+                            <div class="checkbox-item">
+                                <input
+                                    type="checkbox"
+                                    id="risiko_adhaerenz"
+                                    name="risikofaktoren"
+                                    value="adhaerenz"
+                                />
+                                <label for="risiko_adhaerenz">Adhärenz</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input
+                                    type="checkbox"
+                                    id="risiko_belastbarkeit"
+                                    name="risikofaktoren"
+                                    value="belastbarkeit"
+                                />
+                                <label for="risiko_belastbarkeit"
+                                    >funktionelle Belastbarkeit</label
+                                >
+                            </div>
+                            <div class="checkbox-item">
+                                <input
+                                    type="checkbox"
+                                    id="risiko_sonstiges"
+                                    name="risikofaktoren"
+                                    value="sonstiges"
+                                />
+                                <label for="risiko_sonstiges">Sonstiges</label>
+                            </div>
+                        </div>
+                        <textarea
+                            id="risikofaktoren_text"
+                            name="risikofaktoren_text"
+                            placeholder="Weitere Informationen"
+                        ></textarea>
                     </div>
 
                     <div class="fieldset">
@@ -1271,106 +1322,87 @@
                         </table>
                     </div>
 
-                    <div class="fieldset">
-                        <legend>
-                            Risikofaktoren, die Einfluss auf die Ergotherapie
-                            nehmen (können)
-                        </legend>
-                        <div class="checkbox-group">
-                            <div class="checkbox-item">
-                                <input
-                                    type="checkbox"
-                                    id="risiko_keine"
-                                    name="risikofaktoren"
-                                    value="keine"
-                                />
-                                <label for="risiko_keine">keine</label>
-                            </div>
-                            <div class="checkbox-item">
-                                <input
-                                    type="checkbox"
-                                    id="risiko_suizidalitaet"
-                                    name="risikofaktoren"
-                                    value="suizidalitaet"
-                                />
-                                <label for="risiko_suizidalitaet"
-                                    >Suizidalität</label
-                                >
-                            </div>
-                            <div class="checkbox-item">
-                                <input
-                                    type="checkbox"
-                                    id="risiko_schmerz"
-                                    name="risikofaktoren"
-                                    value="schmerz"
-                                />
-                                <label for="risiko_schmerz">Schmerz</label>
-                            </div>
-                            <div class="checkbox-item">
-                                <input
-                                    type="checkbox"
-                                    id="risiko_eigengefaehrdend"
-                                    name="risikofaktoren"
-                                    value="eigengefaehrdend"
-                                />
-                                <label for="risiko_eigengefaehrdend"
-                                    >eigengefährdendes Verhalten</label
-                                >
-                            </div>
-                            <div class="checkbox-item">
-                                <input
-                                    type="checkbox"
-                                    id="risiko_sturz"
-                                    name="risikofaktoren"
-                                    value="sturz"
-                                />
-                                <label for="risiko_sturz">Sturzgefahr</label>
-                            </div>
-                            <div class="checkbox-item">
-                                <input
-                                    type="checkbox"
-                                    id="risiko_fremdgefaehrdend"
-                                    name="risikofaktoren"
-                                    value="fremdgefaehrdend"
-                                />
-                                <label for="risiko_fremdgefaehrdend"
-                                    >fremdgefährdendes Verhalten</label
-                                >
-                            </div>
-                            <div class="checkbox-item">
-                                <input
-                                    type="checkbox"
-                                    id="risiko_adhaerenz"
-                                    name="risikofaktoren"
-                                    value="adhaerenz"
-                                />
-                                <label for="risiko_adhaerenz">Adhärenz</label>
-                            </div>
-                            <div class="checkbox-item">
-                                <input
-                                    type="checkbox"
-                                    id="risiko_belastbarkeit"
-                                    name="risikofaktoren"
-                                    value="belastbarkeit"
-                                />
-                                <label for="risiko_belastbarkeit"
-                                    >funktionelle Belastbarkeit</label
-                                >
-                            </div>
-                            <div class="checkbox-item">
-                                <input
-                                    type="checkbox"
-                                    id="risiko_sonstiges"
-                                    name="risikofaktoren"
-                                    value="sonstiges"
-                                />
-                                <label for="risiko_sonstiges">Sonstiges</label>
-                            </div>
-                        </div>
+                    <div class="form-group">
+                        <label
+                            >Standardisierte Test- und Messverfahren / Assessments</label
+                        >
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Bezeichnung</th>
+                                    <th>
+                                        Zusammenfassung der Ergebnisse der
+                                        Test-/Messverfahren
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <input
+                                            type="text"
+                                            name="_test1"
+                                        />
+                                    </td>
+                                    <td>
+                                        <textarea
+                                            name="_test_erg1"
+                                        ></textarea>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <input
+                                            type="text"
+                                            name="_test2"
+                                        />
+                                    </td>
+                                    <td>
+                                        <textarea
+                                            name="_test_erg2"
+                                        ></textarea>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <input
+                                            type="text"
+                                            name="_test3"
+                                        />
+                                    </td>
+                                    <td>
+                                        <textarea
+                                            name="_test_erg3"
+                                        ></textarea>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    
+
+                    
+
+                    <div class="form-group">
+                        <label
+                            >Ergebnisse der ergotherapeutischen Diagnostik
+                            strukturiert nach ICF</label
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="icf_person_text"
+                            >Personbezogene Faktoren (z.B. Alter, Geschlecht,
+                            Gewohnheiten, Rollen, Werte, kultureller
+                            Hintergrund ...)</label
+                        >
                         <textarea
-                            id="risikofaktoren_text"
-                            name="risikofaktoren_text"
-                            placeholder="Weitere Informationen"
+                            id="icf_person_text"
+                            name="icf_person_text"
                         ></textarea>
                     </div>
 
@@ -1421,25 +1453,6 @@
                                 >https://www.rehadat-icf.de/de/klassifikation</a
                             >
                         </p>
-                    </div>
-
-                    <div class="form-group">
-                        <label
-                            >Ergebnisse der ergotherapeutischen Diagnostik
-                            strukturiert nach ICF</label
-                        >
-                    </div>
-
-                    <div class="form-group">
-                        <label for="icf_person_text"
-                            >Personbezogene Faktoren (z.B. Alter, Geschlecht,
-                            Gewohnheiten, Rollen, Werte, kultureller
-                            Hintergrund ...)</label
-                        >
-                        <textarea
-                            id="icf_person_text"
-                            name="icf_person_text"
-                        ></textarea>
                     </div>
 
                     <div class="table-container">
@@ -2102,69 +2115,7 @@
                                 name="ziel1_timeline"
                             />
                         </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="ziel1_ausfuehrung"
-                                    >Formale Ausführung</label
-                                >
-                                <div class="scale-input">
-                                    <select
-                                        id="ziel1_ausfuehrung"
-                                        name="ziel1_ausfuehrung"
-                                    >
-                                        <option value="">--</option>
-                                        <option value="1">1</option>
-                                        <option value="2">2</option>
-                                        <option value="3">3</option>
-                                        <option value="4">4</option>
-                                        <option value="5">5</option>
-                                        <option value="6">6</option>
-                                        <option value="7">7</option>
-                                        <option value="8">8</option>
-                                        <option value="9">9</option>
-                                        <option value="10">10</option>
-                                    </select>
-                                    <small
-                                        >(10=vollständig möglich, 1=in keiner
-                                        Weise möglich)</small
-                                    >
-                                </div>
-                            </div>
-                            <div class="form-group">
-                                <label for="ziel1_zufriedenheit"
-                                    >Zufriedenheit Klient:in (aktueller Stand)</label
-                                >
-                                <div class="scale-input">
-                                    <select
-                                        id="ziel1_zufriedenheit"
-                                        name="ziel1_zufriedenheit"
-                                    >
-                                        <option value="">--</option>
-                                        <option value="1">1</option>
-                                        <option value="2">2</option>
-                                        <option value="3">3</option>
-                                        <option value="4">4</option>
-                                        <option value="5">5</option>
-                                        <option value="6">6</option>
-                                        <option value="7">7</option>
-                                        <option value="8">8</option>
-                                        <option value="9">9</option>
-                                        <option value="10">10</option>
-                                    </select>
-                                    <small
-                                        >(10=absolut zufrieden, 1=vollkommen
-                                        unzufrieden)</small
-                                    >
-                                </div>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="ziel1_anmerkung">Anmerkung</label>
-                            <textarea
-                                id="ziel1_anmerkung"
-                                name="ziel1_anmerkung"
-                            ></textarea>
-                        </div>
+                        
                     </div>
 
                     <div class="fieldset">
@@ -2231,69 +2182,7 @@
                                 name="ziel2_timeline"
                             />
                         </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="ziel2_ausfuehrung"
-                                    >Formale Ausführung</label
-                                >
-                                <div class="scale-input">
-                                    <select
-                                        id="ziel2_ausfuehrung"
-                                        name="ziel2_ausfuehrung"
-                                    >
-                                        <option value="">--</option>
-                                        <option value="1">1</option>
-                                        <option value="2">2</option>
-                                        <option value="3">3</option>
-                                        <option value="4">4</option>
-                                        <option value="5">5</option>
-                                        <option value="6">6</option>
-                                        <option value="7">7</option>
-                                        <option value="8">8</option>
-                                        <option value="9">9</option>
-                                        <option value="10">10</option>
-                                    </select>
-                                    <small
-                                        >(10=vollständig möglich, 1=in keiner
-                                        Weise möglich)</small
-                                    >
-                                </div>
-                            </div>
-                            <div class="form-group">
-                                <label for="ziel2_zufriedenheit"
-                                    >Zufriedenheit Klient:in (aktueller Stand)</label
-                                >
-                                <div class="scale-input">
-                                    <select
-                                        id="ziel2_zufriedenheit"
-                                        name="ziel2_zufriedenheit"
-                                    >
-                                        <option value="">--</option>
-                                        <option value="1">1</option>
-                                        <option value="2">2</option>
-                                        <option value="3">3</option>
-                                        <option value="4">4</option>
-                                        <option value="5">5</option>
-                                        <option value="6">6</option>
-                                        <option value="7">7</option>
-                                        <option value="8">8</option>
-                                        <option value="9">9</option>
-                                        <option value="10">10</option>
-                                    </select>
-                                    <small
-                                        >(10=absolut zufrieden, 1=vollkommen
-                                        unzufrieden)</small
-                                    >
-                                </div>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="ziel2_anmerkung">Anmerkung</label>
-                            <textarea
-                                id="ziel2_anmerkung"
-                                name="ziel2_anmerkung"
-                            ></textarea>
-                        </div>
+                        
                     </div>
 
                     <div class="fieldset">
@@ -2360,69 +2249,103 @@
                                 name="ziel3_timeline"
                             />
                         </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="ziel3_ausfuehrung"
-                                    >Formale Ausführung</label
-                                >
-                                <div class="scale-input">
-                                    <select
-                                        id="ziel3_ausfuehrung"
-                                        name="ziel3_ausfuehrung"
-                                    >
-                                        <option value="">--</option>
-                                        <option value="1">1</option>
-                                        <option value="2">2</option>
-                                        <option value="3">3</option>
-                                        <option value="4">4</option>
-                                        <option value="5">5</option>
-                                        <option value="6">6</option>
-                                        <option value="7">7</option>
-                                        <option value="8">8</option>
-                                        <option value="9">9</option>
-                                        <option value="10">10</option>
-                                    </select>
-                                    <small
-                                        >(10=vollständig möglich, 1=in keiner
-                                        Weise möglich)</small
-                                    >
-                                </div>
-                            </div>
-                            <div class="form-group">
-                                <label for="ziel3_zufriedenheit"
-                                    >Zufriedenheit Klient:in (aktueller Stand)</label
-                                >
-                                <div class="scale-input">
-                                    <select
-                                        id="ziel3_zufriedenheit"
-                                        name="ziel3_zufriedenheit"
-                                    >
-                                        <option value="">--</option>
-                                        <option value="1">1</option>
-                                        <option value="2">2</option>
-                                        <option value="3">3</option>
-                                        <option value="4">4</option>
-                                        <option value="5">5</option>
-                                        <option value="6">6</option>
-                                        <option value="7">7</option>
-                                        <option value="8">8</option>
-                                        <option value="9">9</option>
-                                        <option value="10">10</option>
-                                    </select>
-                                    <small
-                                        >(10=absolut zufrieden, 1=vollkommen
-                                        unzufrieden)</small
-                                    >
-                                </div>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="ziel3_anmerkung">Anmerkung</label>
-                            <textarea
-                                id="ziel3_anmerkung"
-                                name="ziel3_anmerkung"
-                            ></textarea>
-                        </div>
+                        
+                    </div>
+
+                    
+                    <div class="form-group">
+                        <label
+                            >Aktueller Status der Ausführung
+                            (Ausgangslage)</label
+                        >
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Ziel</th>
+                                    <th>
+                                        Formale Ausführung<br />
+                                        <small
+                                            >10 = vollständig möglich,
+                                            1 = in keiner Weise möglich</small
+                                        >
+                                    </th>
+                                    <th>
+                                        Zufriedenheit Klient:in (aktueller
+                                        Stand)<br />
+                                        <small
+                                            >10 = absolut zufrieden, 1 =
+                                            vollkommen unzufrieden</small
+                                        >
+                                    </th>
+                                    <th>Anmerkung</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Ziel 1</td>
+<td>
+                                        <select name="ziel1_ausfuehrung">
+                                            <option value="">--</option>
+                                            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option>
+                                        </select>
+                                    </td>
+<td>
+                                        <select name="ziel1_zufriedenheit">
+                                            <option value="">--</option>
+                                            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option>
+                                        </select>
+                                    </td>
+                                    <td>
+                                        <textarea
+                                            name="ziel1_anmerkung"
+                                        ></textarea>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Ziel 2</td>
+<td>
+                                        <select name="ziel2_ausfuehrung">
+                                            <option value="">--</option>
+                                            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option>
+                                        </select>
+                                    </td>
+<td>
+                                        <select name="ziel2_zufriedenheit">
+                                            <option value="">--</option>
+                                            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option>
+                                        </select>
+                                    </td>
+                                    <td>
+                                        <textarea
+                                            name="ziel2_anmerkung"
+                                        ></textarea>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Ziel 3</td>
+<td>
+                                        <select name="ziel3_ausfuehrung">
+                                            <option value="">--</option>
+                                            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option>
+                                        </select>
+                                    </td>
+<td>
+                                        <select name="ziel3_zufriedenheit">
+                                            <option value="">--</option>
+                                            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option>
+                                        </select>
+                                    </td>
+                                    <td>
+                                        <textarea
+                                            name="ziel3_anmerkung"
+                                        ></textarea>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
 
                     <div class="form-row">
@@ -3334,6 +3257,26 @@
                         </table>
                     </div>
 
+                    <div class="info-box">
+                        <h4>
+                            Veränderungen im Vergleich zur Diagnostik
+                            strukturiert nach ICF (nur bei
+                            Abschlussevaluation bzw. vor neuer Zielsetzung)
+                        </h4>
+                        <p>
+                            Direktlink zur Suche in der ICF:
+                            <a
+                                href="https://www.dimdi.de/static/de/klassifikationen/icf/icfhtml2005/"
+                                >https://www.dimdi.de/static/de/klassifikationen/icf/icfhtml2005/</a
+                            >
+                            | Direktlink zum ICF-Lotsen:
+                            <a
+                                href="https://www.rehadat-icf.de/de/klassifikation"
+                                >https://www.rehadat-icf.de/de/klassifikation</a
+                            >
+                        </p>
+                    </div>
+
                     <div class="form-group">
                         <label for="abschluss_zusammenfassung"
                             >Zusammenfassung der Abschlussevaluation</label
@@ -3369,12 +3312,58 @@
                         </select>
                     </div>
 
+                    
+
+                    
+
+                    <div class="form-group">
+                        <label for="abschluss_icf_person_text"
+                            >Personbezogene Faktoren (z.B. Alter, Geschlecht,
+                            Gewohnheiten, Rollen, Werte, kultureller
+                            Hintergrund ...)</label
+                        >
+                        <textarea
+                            id="abschluss_icf_person_text"
+                            name="abschluss_icf_person_text"
+                        ></textarea>
+                    </div>
+
                     <div class="info-box">
-                        <h4>
-                            Veränderungen im Vergleich zur Diagnostik
-                            strukturiert nach ICF (nur bei
-                            Abschlussevaluation bzw. vor neuer Zielsetzung)
-                        </h4>
+                        <h4>Kurzinformationen zur ICF</h4>
+                        <p>
+                            <strong>0</strong> = kein Problem (0-4%) |
+                            <strong>1</strong> = leichtes Problem (5-24%) |
+                            <strong>2</strong> = mittleres Problem (25-49%)
+                        </p>
+                        <p>
+                            <strong>3</strong> = großes Problem (50-95%) |
+                            <strong>4</strong> = vollständiges Problem
+                            (96-100%)
+                        </p>
+                        <p>
+                            <strong>F</strong> = Förderfaktor / Ressource
+                            (+) | <strong>B</strong> = Barriere / Defizit (-)
+                        </p>
+                        <p>
+                            <strong>Umweltfaktoren (e)</strong>: z.B. Familie,
+                            Wohnsituation, finanzielle Situation,
+                            Krankenversicherung, Arbeitssituation ...
+                        </p>
+                        <p>
+                            <strong>Teilhabe / Aktivitäten (d)</strong>:
+                            z.B. Arbeit / Schule / Kita,
+                            Freizeitaktivitäten, Haushalt, Mobilität,
+                            Selbstversorgung, Lagewechsel ...
+                        </p>
+                        <p>
+                            <strong>Körperfunktionen (b)</strong>: z.B.
+                            Bewegung, Tonus, kognitive und emotionale
+                            Funktionen, Schmerz ...
+                        </p>
+                        <p>
+                            <strong>Körperstrukturen (s)</strong>: z.B.
+                            Haut, Organe, Gewebe, Gelenke ...
+                        </p>
                         <p>
                             Direktlink zur Suche in der ICF:
                             <a
@@ -3387,18 +3376,6 @@
                                 >https://www.rehadat-icf.de/de/klassifikation</a
                             >
                         </p>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="abschluss_icf_person_text"
-                            >Personbezogene Faktoren (z.B. Alter, Geschlecht,
-                            Gewohnheiten, Rollen, Werte, kultureller
-                            Hintergrund ...)</label
-                        >
-                        <textarea
-                            id="abschluss_icf_person_text"
-                            name="abschluss_icf_person_text"
-                        ></textarea>
                     </div>
 
                     <div class="table-container">
