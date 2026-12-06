@@ -346,6 +346,10 @@
                 width: 80px;
             }
 
+            .print-expanded {
+                display: none;
+            }
+
             @media print {
                 .navigation,
                 .action-buttons,
@@ -381,6 +385,22 @@
                 textarea,
                 select {
                     border: 1px solid #000 !important;
+                }
+
+                textarea {
+                    overflow: visible !important;
+                }
+
+                .print-expanded {
+                    display: block !important;
+                    white-space: normal;
+                    word-break: break-word;
+                    padding: 8px 10px;
+                    border: 1px solid #000 !important;
+                }
+
+                .print-hidden {
+                    display: none !important;
                 }
             }
 
@@ -4563,8 +4583,50 @@
                 input.click();
             }
 
+            function expandFieldsForPrint() {
+                document.querySelectorAll("textarea").forEach((el) => {
+                    if (!el.dataset.printHeight) {
+                        el.dataset.printHeight = el.style.height || "";
+                    }
+                    el.style.height = "auto";
+                    el.style.height = el.scrollHeight + 5 + "px";
+                    el.style.overflow = "visible";
+                });
+                document
+                    .querySelectorAll(
+                        'input[type="text"], input[type="email"], input[type="tel"]',
+                    )
+                    .forEach((el) => {
+                        if (el.value && el.scrollWidth > el.clientWidth + 1) {
+                            const span = document.createElement("div");
+                            span.className = "print-expanded";
+                            span.textContent = el.value;
+                            el.classList.add("print-hidden");
+                            el.insertAdjacentElement("afterend", span);
+                        }
+                    });
+            }
+
+            function restoreFieldsAfterPrint() {
+                document.querySelectorAll("textarea").forEach((el) => {
+                    el.style.height = el.dataset.printHeight || "";
+                    el.style.overflow = "";
+                });
+                document
+                    .querySelectorAll(".print-expanded")
+                    .forEach((el) => el.remove());
+                document
+                    .querySelectorAll(".print-hidden")
+                    .forEach((el) => el.classList.remove("print-hidden"));
+            }
+
+            window.addEventListener("beforeprint", expandFieldsForPrint);
+            window.addEventListener("afterprint", restoreFieldsAfterPrint);
+
             function printForm() {
+                expandFieldsForPrint();
                 window.print();
+                restoreFieldsAfterPrint();
             }
 
             function clearForm() {
