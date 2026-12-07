@@ -4584,6 +4584,9 @@
             }
 
             function expandFieldsForPrint() {
+                if (document.querySelector(".print-expanded")) {
+                    return;
+                }
                 document.querySelectorAll("textarea").forEach((el) => {
                     const span = document.createElement("div");
                     span.className = "print-expanded";
@@ -4622,10 +4625,18 @@
             window.addEventListener("beforeprint", expandFieldsForPrint);
             window.addEventListener("afterprint", restoreFieldsAfterPrint);
 
+            const printMediaQuery = window.matchMedia("print");
+            printMediaQuery.addEventListener("change", (mql) => {
+                if (mql.matches) {
+                    expandFieldsForPrint();
+                } else {
+                    restoreFieldsAfterPrint();
+                }
+            });
+
             function printForm() {
                 expandFieldsForPrint();
                 window.print();
-                restoreFieldsAfterPrint();
             }
 
             function clearForm() {
